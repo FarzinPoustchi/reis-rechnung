@@ -1,0 +1,44 @@
+:root {
+  --primary: #2c5f2d;
+  --primary-light: #4a8b4c;
+  --bg: #f5f5f0;
+  --card-bg: #ffffff;
+  --text: #333333;
+  --text-light: #666666;
+  --border: #ddd;
+  --danger: #d32f2f;
+  --radius: 6px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .invoice-preview-container {
+    padding: 0 !important;
+  }
+
+  .invoice-preview {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+  }
+}
